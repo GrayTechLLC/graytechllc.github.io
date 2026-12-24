@@ -1,0 +1,202 @@
+* {
+    --random-delay: 0s;
+}
+
+body {
+    color: lightgray;
+    background-color: black;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#HeroSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 8px;
+}
+
+#heroCanvas {
+    display: block;
+}
+
+.selectorItem {
+    display: flex;
+    padding-top: 0px;
+    margin-top: 15px;
+    justify-content: center;
+    align-items: center;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 8px;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 90%;
+    background-color: black;
+}
+
+#dcBtn1 {
+    color: red;
+}
+
+.selectorHalo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 8px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.lightcycle:hover {
+    animation-name: Lightcycle;
+    animation-duration: 1s;
+    animation-delay: var(--random-delay);
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+@keyframes Lightcycle {
+  0%   {border-top-color:red; border-top-width: 4px}
+  25%  {border-top-width: 2px; border-right-color:red; border-right-width: 4px}
+  50%  {border-right-width: 2px; border-bottom-color:red; border-bottom-width: 4px}
+  75%  {border-bottom-width: 2px; border-left-color:red; border-left-width: 4px}
+  100% {border-color:black; border-width: 2px}
+}
+
+.animated-gradient:hover {
+  background: radial-gradient(circle at center, #000000, #ff0000, #000000);
+  background-size: 200% 200%; /* Make the background larger than the element */
+  animation: gradient-shift 2s linear infinite alternate; /* Animate the background position */
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 0%;
+  }
+  25% {
+    background-position: 100% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 100%;
+  }
+}
+
+.mainSection {
+    margin-top: 25px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: red;
+    border-radius: 8px;
+    box-shadow: 5px 5px 8px rgba(255, 0, 0, 0.739);
+}
+
+.dcText {
+    display: none; /* Default State at Initialization */
+}
+
+.footer {
+    margin-top: 25px;
+}
+
+.contactHeader {
+  width: 100%;
+  color: red;
+}
+
+.contactBody {
+  margin-top: 25px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: red;
+  border-radius: 8px;
+  box-shadow: 5px 5px 8px rgba(255, 0, 0, 0.739);
+}
+
+.contactItem {
+  margin-top: 25px;
+  margin-left: 25px;
+}
+
+.contactImg {
+  width: 75px;
+  margin-right: 10px;
+}
+
+.socials {
+
+}
+
+.socialImg {
+  height: 75px;
+}
+
+.scrollable {
+    width: auto;
+    height: auto;
+    overflow-y: auto; /* Enable vertical scrolling when content overflows */
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    padding: 10px; /* Add some padding inside the container */
+}
+
+.ubuntu-light {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ubuntu-regular {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ubuntu-medium {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ubuntu-bold {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.ubuntu-light-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.ubuntu-regular-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.ubuntu-medium-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.ubuntu-bold-italic {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}

@@ -1,7 +1,157 @@
 <!DOCTYPE html>
-<html>
-<head><title>My Site</title></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrayTech LLC</title>
+    <link rel="icon" href="img/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
 <body>
-  <h1>GrayTech.llc</h1>
+    <!-- <div class="container header">
+        <div class="row">
+            <div class="col selectorItem lightcycle">
+                Overview
+            </div>
+            <div class="col selectorItem lightcycle">
+                Services
+            </div>
+            <div class="col selectorItem lightcycle">
+                Case Studies
+            </div>
+            <div class="col selectorItem lightcycle">
+                Blog
+            </div>
+            <div class="col selectorItem lightcycle">
+                Contact
+            </div>
+    </div> -->
+    <div id="HeroSection" class="container heroSection">
+        <canvas id="heroCanvas"></canvas>
+    </div>
+        <div id="SelectorSection" class="container selectorSection">
+        <div class="row">
+            <div id="dcBtn1" class="col dcBtn selectorItem lightcycle">
+                CyberSecurity Assessments
+            </div>
+            <div id="dcBtn2" class="col dcBtn selectorItem lightcycle">
+                System Security
+            </div>
+            <div id="dcBtn3" class="col dcBtn selectorItem lightcycle">
+                Network Security
+            </div>
+            <div id="dcBtn4" class="col dcBtn selectorItem lightcycle">
+                Data Security
+            </div>
+            <div id="dcBtn5" class="col dcBtn selectorItem lightcycle">
+                Community Outreach
+            </div>
+        </div>
+    </div>
+    <div id="MainSection"class="container mainSection">
+        <div id="dcText1" class="dcText scrollable">
+            <ul>
+                <li>Our Team can work with your Organization to define a detailed Security Assessment to fit your business needs and technical requirements.</li> 
+                <ul>
+                    <li>We will document the scope of the assessment in a Specification and present a proposal for execution of the assessment.</li>
+                    <li>Upon your approval, our team of specialists will execute the Assessment in accordance with the Specification and provide you with a detailed report of the results, including details for any security risks or exceptions identified during the assessment.</li>  
+                    <li>We can then discuss your needs for remediation of any issues found and provide followup proposals for specific remediation projects.</li>
+                </ul>
+                <li>We can also assist your Organization with the planning and implementation of Post Quantum Cryptography for your internal systems, databases, and web applications</li>
+            </ul>
+        </div>
+        <div id="dcText2" class="dcText scrollable">
+            <ul>
+                <li>We provide Design and Implementation Services to address Security concerns and requirements for a variety of systems:</li>
+                <ul>
+                    <li>Embedded Systems / Devices (including OT/ICS)</li> 
+                    <li>Individual Workstations</li>
+                    <li>Mobile Devices</li>
+                    <li>Distributed Systems (MultiCampus, International, Hybrid, etc)</li>
+                    <li>Cloud Based Systems (AWS / Google / etc)</li> 
+                </ul>
+                <li>We can also review your existing systems and provide proposals for improving Performance, Reliability, and Security</li>
+            </ul>
+        </div>
+        <div id="dcText3" class="dcText scrollable">
+            <ul>
+                <li>We provide Design and Implementation Services to address Security concerns and Accessibility requirements for Local and Wide Area Networks:</li>
+                <ul>
+                    <li>Network / SubNetwork Segmentation and Access Controls</li>
+                    <li>Firewall Installation and Configuration</li>
+                    <li>Secure Remote Access and VPN Setup and Administration</li>
+                    <li>Installation and Operation of Network Security Appliances (EDR, EDLP, DLP, etc)</li>
+                    <li>Traffic Logging and Analysis</li>
+                </ul>
+                <li>We can also review your existing networks and provide proposals for improving Performance, Reliability, and Security</li>
+            </ul>
+        </div>
+        <div id="dcText4" class="dcText scrollable">
+            <ul>
+                <li>Our Database Security Team can work with your Data Management Teams to ensure that Data is secured and protected from unauthorized access, corruption, loss, and exfiltration.</li>
+                <ul>
+                    <li>Ensure Secure Authenticated and Authorized Access to Internal and Client Data</li>
+                    <li>Identifying and Addressing Known Vulnerabilities per latest NIST NVD and KEV Data</li>
+                    <li>Reviewing Access Roles and Privileges using Least Privilege Access models</li>
+                    <li>Reviewing External Data Sources and Applications (including Web Apps and Storefronts) for Data Sanitization and Encyption</li>
+
+                </ul>
+            </ul>
+        </div>
+        <div id="dcText5" class="dcText scrollable">
+            <p>GrayTech offers Informational and Educational Sessions to local community groups to raise awareness within at-risk groups and provide actionable steps that can be taken to minimze risk and safeguard against active threats and threat scenarios. 
+            Please contact GrayTech (information below) if you would like to schedule a Session for your Community Group.
+            </p>
+            <p>
+            Risk Awareness and Management Sessions are also available to Professional Organizations. Please contact GrayTech for more details. 
+            </p>
+        </div>
+    </div>
+
+    <div id="Footer" class="container footer">
+            <div id="Contact" class="contactHeader lightcycle">
+                Contact
+            </div>
+            <div id="ContactBody" class="contactBody">
+                <h4 class="contactItem">For More Information Contact Us at:</h4>
+                <p class="contactItem">
+                    <img class="contactImg" style="height:20px; width:auto" src="img/Gmail_logo.png" alt="Signal Logo"/> george@graytech.llc
+                </p>
+                <p class="contactItem">
+                   <img class="contactImg" style="margin-left:8px; height:25px; width:auto" src="img/Phone.png" alt="Signal Logo"/> +1 650.430.3830
+                </p>
+                <p class="contactItem">
+                        <img class="contactImg" src="img/Signal-Logo.png" alt="Signal Logo"/> @GrayTech.42
+                </p>
+                <!-- <div id="Socials" class="socials">
+                    <a href="https://www.x.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="socialImg" src="img/x-logo-icon.png" alt="Join GrayTech on X"/>
+                    </a>
+                    <a href="https://www.discord.com/" target="_blank" rel="noopener noreferrer">
+                        <img class="socialImg" src="img/discord-logo.png" alt="Join GrayTech on Discord"/>
+                    </a>
+                </div> -->
+            </div>
+    </div>
+
+    <!-- Import Map -->
+        <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three/examples/jsm/"
+            }
+        }
+		</script>
+    <!-- JS Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script type="module" src="js/main.js"></script>
 </body>
-</html>   
+</html>

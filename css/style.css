@@ -22,6 +22,8 @@ body {
 
 #heroCanvas {
     display: block;
+    max-height: 80vh;
+    max-width: Auto;
 }
 
 .selectorItem {
